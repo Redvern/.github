@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Redvern/app/releases/tag/v1.2.52"><img src="https://img.shields.io/badge/Windows-1.2.52-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.52"></a>
   <a href="https://github.com/Redvern/android/releases/tag/v1.0.5"><img src="https://img.shields.io/badge/Android-1.0.5-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.5"></a>
-  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.14"><img src="https://img.shields.io/badge/iOS-1.0.14-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.14"></a>
+  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.15"><img src="https://img.shields.io/badge/iOS-1.0.15-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.15"></a>
 </p>
 
 ## Apps
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | **Windows** | 1.2.52 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.52) |
 | **Android** | 1.0.5 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.5) |
-| **iOS** | 1.0.14 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.14) |
+| **iOS** | 1.0.15 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.15) |
 | **Browser** | 1.2.52 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.52) |
 
 ## Screens
@@ -32,7 +32,7 @@
 <table>
   <tr>
     <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.5 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS main screen" width="100%"><br><sub><b>iOS</b> · 1.0.14 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS main screen" width="100%"><br><sub><b>iOS</b> · 1.0.15 preview</sub></td>
   </tr>
 </table>
 
@@ -50,7 +50,7 @@ These are previews of the current layouts.
 
 ### iOS
 
-**1.0.14** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. The Redvern theme is on by default and keeps Flackle's dark surfaces, with red on the active channel, header and composer. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.15** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. The app opens with Flackle's own look. The Redvern theme is available in Themes, and the developer badge is on by default. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
