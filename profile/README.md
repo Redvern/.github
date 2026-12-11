@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Redvern/app/releases/tag/v1.2.52"><img src="https://img.shields.io/badge/Windows-1.2.52-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.52"></a>
   <a href="https://github.com/Redvern/android/releases/tag/v1.0.5"><img src="https://img.shields.io/badge/Android-1.0.5-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.5"></a>
-  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.15"><img src="https://img.shields.io/badge/iOS-1.0.15-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.15"></a>
+  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.16"><img src="https://img.shields.io/badge/iOS-1.0.16-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.16"></a>
 </p>
 
 ## Apps
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | **Windows** | 1.2.52 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.52) |
 | **Android** | 1.0.5 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.5) |
-| **iOS** | 1.0.15 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.15) |
+| **iOS** | 1.0.16 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.16) |
 | **Browser** | 1.2.52 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.52) |
 
 ## Screens
@@ -32,13 +32,13 @@
 <table>
   <tr>
     <td width="50%"><img src="./assets/android.png?v=1.0.5" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.5 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png?v=1.0.15" alt="Redvern for iOS main screen" width="100%"><br><sub><b>iOS</b> · 1.0.15 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png?v=1.0.16" alt="Redvern for iOS main screen" width="100%"><br><sub><b>iOS</b> · 1.0.16 preview</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/ios-profile.png?v=1.0.15" alt="Redvern for iOS profile card illustration" width="320"><br>
-  <sub><b>iOS</b> · 1.0.15 profile illustration</sub>
+  <img src="./assets/ios-profile.png?v=1.0.16" alt="Redvern for iOS profile card illustration" width="320"><br>
+  <sub><b>iOS</b> · 1.0.16 profile illustration</sub>
 </p>
 
 These are previews of the current layouts. The profile card is an illustration; the app uses Flackle's own profile card.
@@ -55,7 +55,7 @@ These are previews of the current layouts. The profile card is an illustration; 
 
 ### iOS
 
-**1.0.15** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. The Flackle screen opens with its own look. The Redvern theme is available in Themes, and the developer badge is on by default. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.16** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. The Flackle screen opens with its own look. The Redvern theme is available in Themes, and the developer badge is on by default. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
