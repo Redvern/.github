@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redvern/app/releases/tag/v1.2.42"><img src="https://img.shields.io/badge/Windows-1.2.42-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.42"></a>
+  <a href="https://github.com/Redvern/app/releases/tag/v1.2.43"><img src="https://img.shields.io/badge/Windows-1.2.43-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.43"></a>
   <a href="https://github.com/Redvern/android/releases/tag/v1.0.2"><img src="https://img.shields.io/badge/Android-1.0.2-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.2"></a>
   <a href="https://github.com/Redvern/ios/releases/tag/v1.0.6"><img src="https://img.shields.io/badge/iOS-1.0.6-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.6"></a>
 </p>
@@ -17,16 +17,16 @@
 
 | Platform | Version | Status | Get it |
 |---|---|---|---|
-| **Windows** | 1.2.42 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.42) |
+| **Windows** | 1.2.43 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.43) |
 | **Android** | 1.0.2 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.2) |
 | **iOS** | 1.0.6 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.6) |
-| **Browser** | 1.2.42 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.42) |
+| **Browser** | 1.2.43 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.43) |
 
 ## Screens
 
 <p align="center">
   <img src="./assets/windows.png" alt="Redvern for Windows overview" width="100%"><br>
-  <sub><b>Windows</b> · 1.2.42 preview</sub>
+  <sub><b>Windows</b> · 1.2.43 preview</sub>
 </p>
 
 <table>
@@ -42,7 +42,7 @@ These are previews of the current layouts, drawn from the app source.
 
 ### Windows
 
-**1.2.42** is the current installer build, with automatic updates, the new overview, plugins, themes, QuickCSS, an account switcher and Cloud Sync. Get it from the [releases page](https://github.com/Redvern/app/releases/tag/v1.2.42). The source is in [Redvern/app](https://github.com/Redvern/app).
+**1.2.43** is the current installer build, with automatic updates, the new overview, plugins, themes, QuickCSS, an account switcher and Cloud Sync. Get it from the [releases page](https://github.com/Redvern/app/releases/tag/v1.2.43). The source is in [Redvern/app](https://github.com/Redvern/app).
 
 ### Android
 
