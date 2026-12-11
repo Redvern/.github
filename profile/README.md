@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Redvern/app/releases/tag/v1.2.46"><img src="https://img.shields.io/badge/Windows-1.2.46-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.46"></a>
   <a href="https://github.com/Redvern/android/releases/tag/v1.0.4"><img src="https://img.shields.io/badge/Android-1.0.4-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.4"></a>
-  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.9"><img src="https://img.shields.io/badge/iOS-1.0.9-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.9"></a>
+  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.10"><img src="https://img.shields.io/badge/iOS-1.0.10-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.10"></a>
 </p>
 
 ## Apps
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | **Windows** | 1.2.46 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.46) |
 | **Android** | 1.0.4 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.4) |
-| **iOS** | 1.0.9 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.9) |
+| **iOS** | 1.0.10 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.10) |
 | **Browser** | 1.2.46 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.46) |
 
 ## Screens
@@ -32,7 +32,7 @@
 <table>
   <tr>
     <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.4 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.9 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.10 preview</sub></td>
   </tr>
 </table>
 
@@ -50,7 +50,7 @@ These are previews of the current layouts, drawn from the app source.
 
 ### iOS
 
-**1.0.9** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.10** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
