@@ -31,8 +31,8 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.0 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.3 preview</sub></td>
+    <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.1 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.4 preview</sub></td>
   </tr>
 </table>
 
