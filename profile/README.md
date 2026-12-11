@@ -25,19 +25,19 @@
 ## Screens
 
 <p align="center">
-  <img src="./assets/windows.png" alt="Redvern for Windows overview" width="100%"><br>
+  <img src="./assets/windows.png?v=1.2.52" alt="Redvern for Windows overview" width="100%"><br>
   <sub><b>Windows</b> · 1.2.52 preview</sub>
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.5 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS main screen" width="100%"><br><sub><b>iOS</b> · 1.0.15 preview</sub></td>
+    <td width="50%"><img src="./assets/android.png?v=1.0.5" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.5 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png?v=1.0.15" alt="Redvern for iOS main screen" width="100%"><br><sub><b>iOS</b> · 1.0.15 preview</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/ios-profile.png" alt="Redvern for iOS profile card illustration" width="320"><br>
+  <img src="./assets/ios-profile.png?v=1.0.15" alt="Redvern for iOS profile card illustration" width="320"><br>
   <sub><b>iOS</b> · 1.0.15 profile illustration</sub>
 </p>
 
