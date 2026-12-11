@@ -37,11 +37,11 @@
 </table>
 
 <p align="center">
-  <img src="./assets/ios-profile.png" alt="Redvern for iOS profile card and developer badge" width="320"><br>
-  <sub><b>iOS</b> · 1.0.15 profile preview</sub>
+  <img src="./assets/ios-profile.png" alt="Redvern for iOS profile card illustration" width="320"><br>
+  <sub><b>iOS</b> · 1.0.15 profile illustration</sub>
 </p>
 
-These are previews of the current layouts.
+These are previews of the current layouts. The profile card is an illustration; the app uses Flackle's own profile card.
 
 ## Where each app is
 
