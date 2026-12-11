@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/Redvern/app/releases/tag/v1.2.46"><img src="https://img.shields.io/badge/Windows-1.2.46-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.46"></a>
-  <a href="https://github.com/Redvern/android/releases/tag/v1.0.3"><img src="https://img.shields.io/badge/Android-1.0.3-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.3"></a>
-  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.7"><img src="https://img.shields.io/badge/iOS-1.0.7-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.7"></a>
+  <a href="https://github.com/Redvern/android/releases/tag/v1.0.4"><img src="https://img.shields.io/badge/Android-1.0.4-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.4"></a>
+  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.8"><img src="https://img.shields.io/badge/iOS-1.0.8-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.8"></a>
 </p>
 
 ## Apps
@@ -18,8 +18,8 @@
 | Platform | Version | Status | Get it |
 |---|---|---|---|
 | **Windows** | 1.2.46 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.46) |
-| **Android** | 1.0.3 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.3) |
-| **iOS** | 1.0.7 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.7) |
+| **Android** | 1.0.4 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.4) |
+| **iOS** | 1.0.8 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.8) |
 | **Browser** | 1.2.46 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.46) |
 
 ## Screens
@@ -31,8 +31,8 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.3 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.7 preview</sub></td>
+    <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.4 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.8 preview</sub></td>
   </tr>
 </table>
 
@@ -46,11 +46,11 @@ These are previews of the current layouts, drawn from the app source.
 
 ### Android
 
-**1.0.3** is the current Android build. It is a native shell around [flackle.com/app](https://flackle.com/app), with uploads, camera and microphone support, back navigation, and an About page. The APK is debug-signed, so Android will ask you to allow installs from your browser or file manager. It is a sideload build, not a Play Store release.
+**1.0.4** is the current Android build. It is a native shell around [flackle.com/app](https://flackle.com/app), with uploads, camera and microphone support, back navigation, and an About page. The APK is debug-signed, so Android will ask you to allow installs from your browser or file manager. It is a sideload build, not a Play Store release.
 
 ### iOS
 
-**1.0.7** is an unsigned IPA. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.8** is an unsigned IPA. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
