@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redvern/app"><img src="https://img.shields.io/badge/Windows-1.2.31-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.31"></a>
+  <a href="https://github.com/Redvern/app"><img src="https://img.shields.io/badge/Windows-1.2.33-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.33"></a>
   <a href="https://github.com/Redvern/android/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Android-1.0.0-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.0"></a>
   <a href="https://github.com/Redvern/ios/releases/tag/v1.0.3"><img src="https://img.shields.io/badge/iOS-1.0.3-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.3"></a>
 </p>
@@ -17,18 +17,22 @@
 
 | Platform | Version | Status | Get it |
 |---|---|---|---|
-| **Windows** | 1.2.31 | Installer build | [Source](https://github.com/Redvern/app) |
+| **Windows** | 1.2.33 | Installer build | [Source](https://github.com/Redvern/app) |
 | **Android** | 1.0.0 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.0) |
 | **iOS** | 1.0.3 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.3) |
 | **Browser** | 1.2.33 | Userscript + extension | [Source](https://github.com/Redvern/app) |
 
 ## Screens
 
+<p align="center">
+  <img src="./assets/windows.png" alt="Redvern for Windows overview" width="100%"><br>
+  <sub><b>Windows</b> · 1.2.33 preview</sub>
+</p>
+
 <table>
   <tr>
-    <td width="50%"><img src="./assets/windows.png" alt="Redvern for Windows overview" width="100%"><br><sub><b>Windows</b> · 1.2.31 preview</sub></td>
-    <td width="25%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.0 preview</sub></td>
-    <td width="25%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.3 preview</sub></td>
+    <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.0 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.3 preview</sub></td>
   </tr>
 </table>
 
@@ -38,7 +42,7 @@ These are previews of the current layouts, drawn from the app source.
 
 ### Windows
 
-**1.2.31** is the current installer build. It adds the new overview, plugins, themes, QuickCSS, an account switcher and Cloud Sync to the Flackle desktop app. The source is in [Redvern/app](https://github.com/Redvern/app).
+**1.2.33** is the current installer build. It adds the new overview, plugins, themes, QuickCSS, an account switcher and Cloud Sync to the Flackle desktop app. The source is in [Redvern/app](https://github.com/Redvern/app). The newest public installer on the releases page is 1.0.18.
 
 ### Android
 
@@ -56,7 +60,7 @@ The browser extension and userscript build from the same code as the Windows app
 
 Redvern is a community project. It is not affiliated with Flackle or Folkward LLC. Flackle is their trademark.
 
-The apps are GPL-3.0-or-later.
+The apps are GPL-3.0.
 
 ## Links
 
