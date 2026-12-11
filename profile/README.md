@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/Redvern/app/releases/tag/v1.2.34"><img src="https://img.shields.io/badge/Windows-1.2.34-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.34"></a>
   <a href="https://github.com/Redvern/android/releases/tag/v1.0.2"><img src="https://img.shields.io/badge/Android-1.0.2-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.2"></a>
-  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.5"><img src="https://img.shields.io/badge/iOS-1.0.5-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.5"></a>
+  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.6"><img src="https://img.shields.io/badge/iOS-1.0.6-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.6"></a>
 </p>
 
 ## Apps
@@ -19,7 +19,7 @@
 |---|---|---|---|
 | **Windows** | 1.2.34 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.34) |
 | **Android** | 1.0.2 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.2) |
-| **iOS** | 1.0.5 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.5) |
+| **iOS** | 1.0.6 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.6) |
 | **Browser** | 1.2.34 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.34) |
 
 ## Screens
@@ -32,7 +32,7 @@
 <table>
   <tr>
     <td width="50%"><img src="./assets/android.png" alt="Redvern for Android About screen" width="100%"><br><sub><b>Android</b> · 1.0.2 preview</sub></td>
-    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.5 preview</sub></td>
+    <td width="50%"><img src="./assets/ios.png" alt="Redvern for iOS About screen" width="100%"><br><sub><b>iOS</b> · 1.0.6 preview</sub></td>
   </tr>
 </table>
 
@@ -50,7 +50,7 @@ These are previews of the current layouts, drawn from the app source.
 
 ### iOS
 
-**1.0.5** is an unsigned IPA. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.6** is an unsigned IPA. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
