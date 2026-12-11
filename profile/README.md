@@ -36,6 +36,11 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="./assets/ios-profile.png" alt="Redvern for iOS profile card and developer badge" width="320"><br>
+  <sub><b>iOS</b> · 1.0.15 profile preview</sub>
+</p>
+
 These are previews of the current layouts.
 
 ## Where each app is
@@ -50,7 +55,7 @@ These are previews of the current layouts.
 
 ### iOS
 
-**1.0.15** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. The app opens with Flackle's own look. The Redvern theme is available in Themes, and the developer badge is on by default. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.15** is an unsigned IPA with the Redvern mods, plugins, themes and QuickCSS. The Flackle screen opens with its own look. The Redvern theme is available in Themes, and the developer badge is on by default. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
