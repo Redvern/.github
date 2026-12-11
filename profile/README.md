@@ -8,25 +8,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redvern/app"><img src="https://img.shields.io/badge/Windows-1.2.33-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.33"></a>
-  <a href="https://github.com/Redvern/android/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Android-1.0.0-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.0"></a>
-  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.3"><img src="https://img.shields.io/badge/iOS-1.0.3-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.3"></a>
+  <a href="https://github.com/Redvern/app/releases/tag/v1.2.34"><img src="https://img.shields.io/badge/Windows-1.2.34-ff3b3b?style=flat-square&logo=windows&logoColor=white" alt="Windows 1.2.34"></a>
+  <a href="https://github.com/Redvern/android/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/Android-1.0.1-ff3b3b?style=flat-square&logo=android&logoColor=white" alt="Android 1.0.1"></a>
+  <a href="https://github.com/Redvern/ios/releases/tag/v1.0.4"><img src="https://img.shields.io/badge/iOS-1.0.4-ff3b3b?style=flat-square&logo=apple&logoColor=white" alt="iOS 1.0.4"></a>
 </p>
 
 ## Apps
 
 | Platform | Version | Status | Get it |
 |---|---|---|---|
-| **Windows** | 1.2.33 | Installer build | [Source](https://github.com/Redvern/app) |
-| **Android** | 1.0.0 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.0) |
-| **iOS** | 1.0.3 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.3) |
-| **Browser** | 1.2.33 | Userscript + extension | [Source](https://github.com/Redvern/app) |
+| **Windows** | 1.2.34 | Installer build | [Download](https://github.com/Redvern/app/releases/tag/v1.2.34) |
+| **Android** | 1.0.1 | Released · sideload APK | [Download](https://github.com/Redvern/android/releases/tag/v1.0.1) |
+| **iOS** | 1.0.4 | Released · unsigned IPA | [Download](https://github.com/Redvern/ios/releases/tag/v1.0.4) |
+| **Browser** | 1.2.34 | Userscript + extension | [Download](https://github.com/Redvern/app/releases/tag/v1.2.34) |
 
 ## Screens
 
 <p align="center">
   <img src="./assets/windows.png" alt="Redvern for Windows overview" width="100%"><br>
-  <sub><b>Windows</b> · 1.2.33 preview</sub>
+  <sub><b>Windows</b> · 1.2.34 preview</sub>
 </p>
 
 <table>
@@ -42,15 +42,15 @@ These are previews of the current layouts, drawn from the app source.
 
 ### Windows
 
-**1.2.33** is the current installer build. It adds the new overview, plugins, themes, QuickCSS, an account switcher and Cloud Sync to the Flackle desktop app. The source is in [Redvern/app](https://github.com/Redvern/app). The newest public installer on the releases page is 1.0.18.
+**1.2.34** is the current installer build, with the new overview, plugins, themes, QuickCSS, an account switcher and Cloud Sync. Get it from the [releases page](https://github.com/Redvern/app/releases/tag/v1.2.34). The source is in [Redvern/app](https://github.com/Redvern/app).
 
 ### Android
 
-**1.0.0** is the first public Android build. It is a native shell around [flackle.com/app](https://flackle.com/app), with uploads, camera and microphone support, back navigation, and an About page. The APK is debug-signed, so Android will ask you to allow installs from your browser or file manager. It is a sideload build, not a Play Store release.
+**1.0.1** is the current Android build. It is a native shell around [flackle.com/app](https://flackle.com/app), with uploads, camera and microphone support, back navigation, and an About page. The APK is debug-signed, so Android will ask you to allow installs from your browser or file manager. It is a sideload build, not a Play Store release.
 
 ### iOS
 
-**1.0.3** is an unsigned IPA. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
+**1.0.4** is an unsigned IPA. Sideload it with AltStore, Sideloadly or Xcode. The app keeps the Flackle session in WebKit storage on the device and does not collect analytics.
 
 ### Browser
 
