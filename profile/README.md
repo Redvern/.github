@@ -15,10 +15,10 @@
 
 ## Our Domains
 
-| Domains | 
-|---|---|---|
-| redvern.bond |
-| redvern.cyou |
+| Domain | Owned Since
+|---|---|---|---|
+| redvern.bond | 12/11/2026 |
+| redvern.cyou | 12/11/2026 |
 
 ## Apps
 
