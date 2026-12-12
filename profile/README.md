@@ -15,8 +15,8 @@
 
 ## Our Domains
 
-| Domain | Owned Since
-|---|---|---|---|
+| Domain | Owned Since |
+|---|---|
 | redvern.bond | 12/11/2026 |
 | redvern.cyou | 12/11/2026 |
 
